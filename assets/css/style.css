@@ -1,0 +1,100 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+}
+.conteneur{
+    width: 100%;
+    display: flex;
+}
+.conetnt1{
+    width: 35%;
+    padding: 2em;
+}
+.form{
+    width: 100%;
+    box-shadow: 1px 2px 3px 0px #CCC;
+    overflow: hidden;
+    padding: 2em;
+    background-color:#FFF;
+    border-radius: 5px;
+}
+.modification{
+    width: 400px;
+    box-shadow: 1px 2px 3px 0px #CCC;
+    overflow: hidden;
+    padding: 2em;
+    margin: 2em auto;
+    background-color:#FFF;
+    border-radius: 5px;
+}
+input{
+    width: 100%;
+    height: 35px;
+    margin: 0.8em 0;
+    padding-left: 10px;
+    outline: none;
+    transition: all 1s;
+}
+input:focus{
+    transition: all 1s;
+    border: 1.5px solid rgb(2, 82, 185);
+}
+select{
+    width: 100%;
+    height: 40px;
+    margin: 0.8em 0;
+    outline: none;
+}
+h3{
+    text-align: center;
+    margin-bottom: 1.5em;
+    color: rgb(2, 82, 185);;
+}
+.btn{
+    background-color: rgb(2, 82, 185);
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 3px;
+}
+.content2{
+    width: 65%;
+    margin: 1em;
+}
+table{
+    border-collapse: collapse;
+}
+td, th{
+    padding: 10px;
+    border: 1px solid #CCC;
+    text-align: center;
+}
+.act-modif{
+    text-decoration: none;
+    color: #FFF;
+    margin: 0 6px;
+    background-color: rgb(2, 82, 185);
+    padding: 6px 8px;
+    border-radius: 3px;
+    font-size: 14px;
+}
+.act-sup{
+    text-decoration: none;
+    background-color: rgb(215, 2, 2);
+    padding: 6px 8px;
+    border-radius: 3px;
+    font-size: 14px;
+    color: #FFF;
+    margin: 0 6px;
+}
+th{
+    background-color: rgb(2, 82, 185);
+    color: #FFF;
+}
